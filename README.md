@@ -1,5 +1,9 @@
  MazeAttack
 
+ ## Gameplay
+
+![MazeAttack gameplay](docs/gameplay.gif)
+
 MazeAttack is a simple terminal-based shooting game written in C. Blast your advesaries away before they get to you through a maze. It’s a fun exercise in real-time input, game logic, and terminal rendering — all in under a few hundred lines of C code!
 NOTE: The original game was authored in 2020(game.c) but a reimplemented version was released in 2026(reimplemented_game.c) to fix glitches including the varying of game speed on different machines.
  Gameplay:
