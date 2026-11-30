@@ -1,2 +1,6 @@
 MazeAttack.exe
 game.dat
+
+# Build artifacts and debug logs
+*.o
+audio_debug.txt

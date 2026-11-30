@@ -1,0 +1,42 @@
+/*	Windows resource script.
+
+		icon1.ico is the application icon, shown in Explorer, the taskbar and
+		Alt+Tab. VERSIONINFO fills in the file properties (right-click ->
+		Properties -> Details) so a release build is identifiable.
+
+		Build with:
+			x86_64-w64-mingw32-windres version.rc -o version_res.o
+			x86_64-w64-mingw32-gcc ... reimplemented_game.c version_res.o -o MazeAttack.exe -lwinmm
+
+		The .rc path is relative to this file, so icon1.ico must sit
+		alongside it (or the path adjusted). */
+
+1 ICON "assets/icon1.ico"
+
+1 VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0x3fL
+FILEFLAGS       0x0L
+FILEOS          0x40004L
+FILETYPE        0x1L
+FILESUBTYPE     0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "ArnoldFromancius"
+            VALUE "FileDescription",  "Maze Attack"
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "MazeAttack"
+            VALUE "OriginalFilename", "MazeAttack.exe"
+            VALUE "ProductName",      "Maze Attack"
+            VALUE "ProductVersion",   "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
