@@ -31,6 +31,8 @@ cd MazeAttack
 gcc -o maze reimplemented_game.c 
 ./maze
 
+**Note:** Windows 11 users are advised to use Windows Console Host instead of Windows Terminal for the intended visual experience.
+
  Controls:
 
     LEFT (left), RIGHT (right), UP (shoot), DOWN (grenade) 
@@ -57,3 +59,5 @@ MazeAttack/
  License:
 
 This project is licensed under the [MIT License](LICENSE). Feel free to play, modify, or build upon it!
+
+
